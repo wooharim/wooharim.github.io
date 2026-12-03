@@ -317,6 +317,7 @@ RUCY
 Rui Shironeko
 ruimi（るいみ）
 Ruka
+ruru-shurika
 Rusty Nail
 ryansaur
 saki_k
@@ -442,7 +443,6 @@ Zuri
 とんこ 木間
 ナタデココ
 にこん にこん
-にょろ
 ヌウア
 ねこ_slp
 ねこにゃんこ
@@ -454,7 +454,6 @@ Zuri
 ぺんぐ
 ぽぽちゃん_
 ぽん__
-まっちゃ
 みかん寝こ
 みゃ
 もちの子
