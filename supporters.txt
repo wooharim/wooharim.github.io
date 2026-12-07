@@ -32,7 +32,6 @@ eitys3
 Emo
 Eric Schrand
 Eun Ji
-Evangile G
 ʚ코코아ɞ
 Feral Stella
 FlexedTie
@@ -48,7 +47,6 @@ justin qu
 kinkyboy_
 Kosmik_
 Kotori-
-Kouha Fubuki
 Kranos_
 LAGNAROCK
 Lazminq art
@@ -67,7 +65,6 @@ Nitro Fox
 peculiarzero
 Peruseusu
 Rap
-Rezis
 RIKO RIKO
 Ronier Smith
 S_Kazane
@@ -95,7 +92,6 @@ wefow
 Wildcard Buzzenge
 Yuki Hiragino
 Z
-ৡۣElrina༒
 곰돌이_
 김 눈굴
 나스카
@@ -104,7 +100,6 @@ Z
 린 키
 마나비츠리
 미 네
-밤유
 백영 by
 스코시즘
 이 조
@@ -300,6 +295,7 @@ R_Alastor
 Rala
 Ramia
 Raven
+Rezis
 ribe
 Rinkei_
 Rinko Polo
