@@ -81,7 +81,6 @@ TAKU
 takumin
 Tees_
 Tetrit 테트릿
-Thalia
 TheNeonLynx
 to Hu
 Tofu Maple
@@ -314,7 +313,6 @@ Tetrit 테트릿
 ToMo San
 TopBootyBanger
 TOTOM
-TritonΨ
 tsuri
 tyler mccluskey
 UFOnian
